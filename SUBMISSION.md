@@ -1,8 +1,8 @@
 **Submission Header:** Problem 2: Illiquid Asset Valuation & Uncertainty Calibration
 **Candidate Name:** Sutikshan Pathania
-**Institution & Roll Identifier:** VIT Bhopal University | `<ROLL_NUMBER>`
-**GitHub Repository Link:** `<REPO_URL>`
-**Target Commit Hash:** `<COMMIT_SHA>`
+**Institution & Roll Identifier:** VIT Bhopal University | 23BAI11245
+**GitHub Repository Link:** https://github.com/sutikshan23bai11245-cell/yubi-challenge-nocap
+**Target Commit Hash:** Final commit on main; exact SHA given in the submission email
 
 ## 1. Problem Definition
 Price bonds that rarely or never trade, and quantify how wrong each price might be. The hard part is **selection bias**: untraded bonds are smaller and riskier than the traded bonds we learn from, so a naive 90% band delivers ~75% on exactly the risky names.
